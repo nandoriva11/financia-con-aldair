@@ -35,6 +35,30 @@ const autos = [
         precio: "/.23.000 - $/.29.000",
         imagen: "img/toyota_yaris_cros.webp",
         whatsapp: "51905550647"
+    },
+    {
+        modelo: "Toyota Corolla Cros",
+        precio: "/.26.000 - $/.36.000",
+        imagen: "img/toyota_corolla_cros.webp",
+        whatsapp: "51905550647"
+    },
+    {
+        modelo: "Toyota RAV4",
+        precio: "/.32.600 - $/.47.600",
+        imagen: "img/toyota_rav4.webp",
+        whatsapp: "51905550647"
+    },
+    {
+        modelo: "Toyota LC PRADO",
+        precio: "/.83.000 - $/.93.840",
+        imagen: "img/toyota_.webp",
+        whatsapp: "51905550647"
+    },
+    {
+        modelo: "Toyota 4RUNNER",
+        precio: "/.75.000 - $/.83.000",
+        imagen: "img/toyota_.webp",
+        whatsapp: "51905550647"
     }
 ];
 
